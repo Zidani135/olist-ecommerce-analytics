@@ -1,0 +1,6 @@
+-- Dia 2: responder aqui, uma consulta por pergunta
+-- 1. Receita por mês
+-- 2. Receita por categoria e UF
+-- 3. Ticket médio
+-- 4. % de entregas atrasadas por UF
+-- 5. Nota média: no prazo vs atrasado
