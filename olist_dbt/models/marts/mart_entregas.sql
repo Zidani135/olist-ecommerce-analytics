@@ -11,7 +11,8 @@ select
     c.customer_state as uf,
     o.order_purchase_timestamp,
     case
-        when o.order_delivered_customer_date > o.order_estimated_delivery_date
+        when o.order_estimated_delivery_date is null then 'sem_estimativa'
+        when cast(o.order_delivered_customer_date as date) > cast(o.order_estimated_delivery_date as date)
         then 'atrasado' else 'no_prazo'
     end as entrega,
     r.review_score
