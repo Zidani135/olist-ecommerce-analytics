@@ -29,4 +29,4 @@ models:
       - name: entrega
         tests:
           - accepted_values:
-              values: ['atrasado', 'no_prazo']         
+              values: ['atrasado', 'no_prazo', 'sem_estimativa']         

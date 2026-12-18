@@ -10,7 +10,7 @@ Quais categorias e regiões geram mais receita, onde a entrega atrasa mais e com
 
 ## Principais achados
 
-- **99.441 pedidos** analisados, com receita de **R$ 16,01 milhões** e ticket médio de **R$ 160,99**.
+- **99.441 pedidos** analisados, volume financeiro dos pedidos de **R$ 16,01 milhões** e ticket médio de **R$ 160,99**.
 - Pico de vendas em **novembro/2017** (7.289 pedidos, ~R$ 1,15 milhão), compatível com a Black Friday.
 - **Beleza e saúde** lidera a receita por categoria (~R$ 1,23 milhão); relógios e presentes vem logo atrás com ticket bem maior.
 - **8,11%** das entregas atrasaram, mas o atraso varia muito por UF: **~24% em AL** contra **~6% em SP**. Norte e Nordeste concentram os maiores percentuais e os maiores tempos de entrega (média geral de **12,5 dias**; RR perto de 30 dias).
@@ -52,6 +52,7 @@ python -m venv .venv
 pip install -r requirements.txt
 python src/clean.py
 ```
+Para rodar a modelagem dbt (DuckDB local), configure o perfil uma vez em ~/.dbt/profiles.yml apontando para um arquivo DuckDB local e execute dbt build dentro de olist_dbt/ (cria staging + mart e roda os 9 testes).
 
 
 Saída: tabelas limpas em `data/processed/` (Parquet) e um resumo no terminal. As consultas SQL estão em `sql/perguntas.sql` e o dashboard em `olist-dashboard.pbix`.
