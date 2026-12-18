@@ -19,3 +19,14 @@ models:
         tests:
           - unique
           - not_null
+  - name: mart_entregas
+    description: "Uma linha por pedido entregue, com UF, classificação de entrega e nota média das avaliações do pedido."
+    columns:
+      - name: order_id
+        tests:
+          - unique
+          - not_null
+      - name: entrega
+        tests:
+          - accepted_values:
+              values: ['atrasado', 'no_prazo']         
